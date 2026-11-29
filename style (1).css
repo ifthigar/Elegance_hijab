@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --eh-cream: #FAF8F5;
+  --eh-ivory: #F7F4EB;
+  --eh-ink: #1C2520;
+  --eh-emerald: #0A3622;
+  --eh-emerald-mid: #0F4C30;
+  --eh-gold: #C5A059;
+  --eh-gold-light: #DFC07D;
+  --eh-gold-dark: #8C6B2B;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--eh-cream);
+  color: var(--eh-ink);
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
